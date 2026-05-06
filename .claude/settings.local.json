@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"http://localhost:3000/app/profile-link\")",
+      "Bash(grep -oE '\\(Error|error|cannot|Cannot|TypeError\\)[^<]{0,200}')"
+    ]
+  }
+}
